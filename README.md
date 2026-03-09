@@ -1,0 +1,2 @@
+# Why-Graphic-Design-is-a-High-Demand-Career-in-2026
+Graphic design is one of the most in-demand careers in 2026 as businesses rely heavily on visual content for branding, marketing, and social media. Skilled designers are needed across industries and freelancing platforms. Learning from the best graphic design institute in Perinthalmanna, Adwils Media School, helps students gain practical skills.
